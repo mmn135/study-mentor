@@ -1,0 +1,5 @@
+node_modules
+dist
+_deploy
+study-mentor.db
+*.zip
